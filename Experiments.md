@@ -25,7 +25,7 @@ $ python3.6 -m client.app --vis
 $ client.killall
 ```
 
-Test #3 Simple Synchronization and load balancing
+## Test #3 Simple Synchronization and load balancing
 
 We will spawn 2 servers in a separate terminal and two clients, one for each. 
 Note that the second client will be connected to the server with no client automatically. (**Load Balancing**)
@@ -48,8 +48,6 @@ $ server.kill 1
 
 % [All clients will be connected to Jonas]
 ```
-…
-
 
 > Note client 1 is connected to one server and the other one to another server. 
 
