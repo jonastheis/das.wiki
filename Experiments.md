@@ -39,14 +39,14 @@ $ python3.6 -m server.app --vis --config ./test/das_dist.json
 
 $ client.init 10
 
-% [In different windows]
+% [In different terminal]
 $ cat log/client_1.log 
 $ cat log/client_2.log 
 
 % [Kill server1]
 $ server.kill 1
 
-% [All clients will be connected to Jonas]
+% [All clients will be connected to Server2]
 ```
 
 > Note client 1 is connected to one server and the other one to another server. 
